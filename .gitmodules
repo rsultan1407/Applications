@@ -1,0 +1,3 @@
+[submodule "game-of-life"]
+	path = game-of-life
+	url = https://github.com/rsultan1407/game-of-life.git
